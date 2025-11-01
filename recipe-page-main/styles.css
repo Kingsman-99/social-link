@@ -1,0 +1,132 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@600&family=Young+Serif&display=swap'); */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: hsl(30, 54%, 90%);
+    color: #333;
+    width: 100%;
+    line-height: 1.6;
+    padding: 20px;
+    font-size: 400;
+    display: flex;
+    align-items: center;
+}
+
+.container {
+    max-width:715px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 35px;
+    border-radius: 8px;
+}
+
+.header {
+    text-align: flex-end;
+    margin-bottom: 40px;
+}
+
+.header img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.header h1 {
+    font-size: 2.5em;
+}
+.header p {
+    font-size: 1em;
+    color: #666;
+}
+.prep-time {
+   background-color: hsl(330, 100%, 98%);
+   height: 150px;
+   padding: 12px;
+}
+.prep-time h2 {
+    color: hsl(332, 51%, 32%);
+    margin-left: 9px;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.prep-time-list li {
+    font-size: 17px;
+    margin-left: 18px;
+    margin-bottom: 6px;
+    list-style-position: inside;
+}
+
+.prep-time-list span {
+    font-weight: bold;
+}
+
+li::marker {
+    color: hsl(332, 51%, 32%);
+}
+
+.ingredients h2 {
+    color: hsl(332, 51%, 32%);
+    font-size: 30px;
+    margin-bottom: 1rem;
+}
+
+.ingredients-list li {
+    font-size: 17px;
+    /* margin-left: 18px; */
+    margin-bottom: 5px;
+    list-style-position: inside;
+}
+ .instruction {
+    display: flex;
+    flex-direction: column;
+    font-size: 17px;
+    text-decoration: none;
+}  
+.instruction .list {
+    list-style-position: inside;
+    
+}
+
+
+
+.nutrition {
+    margin-top: 1rem;
+}
+.nutrition-table {
+    /* justify-content: space-between; */
+    /* align-items: center; */
+}
+
+.nutrition-table {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+
+    margin-top: 1rem;
+    margin-bottom: 6px;
+}
+
+.nutrition-row {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+    justify-content: flex-start;
+}
+
+.grams {
+    font-weight: bold;
+    color: hsl(14, 45%, 36%);
+}
+
+
+hr {
+    opacity: 0.3;
+}
+
